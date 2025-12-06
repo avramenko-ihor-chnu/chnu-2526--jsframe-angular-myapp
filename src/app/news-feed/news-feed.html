@@ -1,0 +1,51 @@
+<div class="container mx-auto px-4 py-8">
+	<div class="flex items-center justify-between mb-8 border-b pb-4 border-gray-200">
+		<h1 class="text-4xl font-extrabold text-gray-900">
+			Latest Tech News 📰
+		</h1>
+		<span class="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800 shadow-md">
+			{{ news().length }} Topics
+		</span>
+	</div>
+
+	<div class="space-y-6">
+		@for (item of news(); track item.id) {
+		<article class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out border border-gray-100">
+			<h2 class="text-2xl font-semibold text-gray-800 mb-2">
+				{{ item.title }}
+			</h2>
+
+			<div class="flex items-center space-x-4 text-sm text-gray-500 mb-4">
+				<p>
+					<i class="fas fa-calendar-alt mr-1"></i>
+					Published: **{{ item.published }}**
+				</p>
+				<p>
+					<i class="fas fa-clock mr-1"></i>
+					Read Time: **{{ item['read-time'] }}**
+				</p>
+			</div>
+
+			<p class="text-gray-700 leading-relaxed mb-4">
+				{{ item.body }}
+			</p>
+
+			@if (item.body.includes('Rust') || item.body.includes('TypeScript') || item.body.includes('Deno')) {
+			<div class="mt-4">
+				<span class="inline-flex items-center rounded-md bg-indigo-50 px-2 py-1 text-xs font-medium text-indigo-700 ring-1 ring-inset ring-indigo-600/20">
+					Related to Your Project 🚀
+				</span>
+			</div>
+			}
+		</article>
+		}
+		
+		@empty {
+		<div class="text-center p-10 bg-gray-50 rounded-lg shadow-inner">
+			<p class="text-lg text-gray-600">
+				Loading news feed... or no articles found.
+			</p>
+		</div>
+		}
+	</div>
+</div>

@@ -1,0 +1,35 @@
+<nav class="flex items-center justify-between bg-indigo-600 p-4 shadow-md text-white">
+
+	<a [routerLink]="['/']" class="flex items-center gap-2 hover:opacity-80 transition-opacity">
+		<span class="material-symbols-outlined">storefront</span>
+		<h1 class="text-xl font-bold">My Store</h1>
+	</a>
+
+	<div class="flex items-center gap-4">
+
+		@if (authService.isLoggedIn()) {
+		<a [routerLink]="['/profile']"
+		   class="flex items-center gap-1 hover:text-indigo-200 transition-colors"
+		   title="Go to Profile"
+		>
+			<span class="material-symbols-outlined">person</span>
+			<span class="hidden sm:inline">Profile</span>
+		</a>
+
+		<button (click)="handleLogout()"
+		        class="flex items-center gap-1 bg-indigo-800 hover:bg-indigo-900 px-3 py-1.5 rounded transition-colors text-sm font-medium"
+		>
+			<span class="material-symbols-outlined text-sm">logout</span>
+			Logout
+		</button>
+		}
+		@else {
+		<a [routerLink]="['/login']"
+		   class="flex items-center gap-1 bg-white text-indigo-600 hover:bg-gray-100 px-4 py-2 rounded font-semibold shadow-sm transition-colors"
+		>
+			<span class="material-symbols-outlined">login</span>
+			Login
+		</a>
+		}
+	</div>
+</nav>

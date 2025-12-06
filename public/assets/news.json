@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Rust 1.83 Released with Performance Improvements",
+    "read-time": "5-10min",
+    "published": "05.12.2025",
+    "body": "The Rust team announced version 1.83 with significant compiler performance gains and new async capabilities. Developers report up to 15% faster compilation times on large projects. The release includes improved borrow checker diagnostics and enhanced macro debugging tools."
+  },
+  {
+    "id": 2,
+    "title": "TypeScript 5.7 Introduces Better Deno Support",
+    "read-time": "3-7min",
+    "published": "04.12.2025",
+    "body": "Microsoft's latest TypeScript update brings native Deno runtime compatibility and enhanced module resolution. The changes simplify cross-platform development between Node.js and Deno environments, with improved type checking for web APIs."
+  },
+  {
+    "id": 3,
+    "title": "SolidJS Gains Momentum in 2025 Framework Survey",
+    "read-time": "4-8min",
+    "published": "03.12.2025",
+    "body": "Recent developer surveys show SolidJS adoption growing 40% year-over-year. The fine-grained reactivity framework appeals to developers seeking performance without bundle size bloat. Deno integration continues improving with new middleware support."
+  },
+  {
+    "id": 4,
+    "title": "Linux Kernel 6.12 Focuses on Rust Integration",
+    "read-time": "6-12min",
+    "published": "02.12.2025",
+    "body": "Linus Torvalds announces 300+ Rust modules successfully integrated into the mainline kernel. The milestone represents years of work to make critical system components memory-safe while maintaining performance. Initial benchmarks show promising results."
+  },
+  {
+    "id": 5,
+    "title": "Deno 2.0 Beta Adds WebGPU Support",
+    "read-time": "5-9min",
+    "published": "01.12.2025",
+    "body": "The latest Deno runtime beta includes experimental WebGPU implementation for GPU-accelerated applications. Developers can now access GPU compute capabilities directly from TypeScript, opening new possibilities for scientific computing and graphics applications."
+  }
+]
